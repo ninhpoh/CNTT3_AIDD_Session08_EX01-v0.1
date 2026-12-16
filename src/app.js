@@ -1,5 +1,10 @@
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import express from 'express';
 import { createBookingService, BookingError } from './bookingService.js';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const PUBLIC_DIR = path.join(__dirname, '..', 'public');
 
 /**
  * Create and configure the Express application.
@@ -11,6 +16,7 @@ export function createApp(options = {}) {
   const bookingService = createBookingService(options);
 
   app.use(express.json());
+  app.use(express.static(PUBLIC_DIR));
 
   // Handle malformed JSON request bodies cleanly
   app.use((err, _req, res, next) => {
