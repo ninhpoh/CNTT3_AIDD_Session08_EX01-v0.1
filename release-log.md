@@ -10,6 +10,7 @@ Commit gắn tag v0.1: (chưa gắn)
 |---|---|---|---|---|
 | Task 1 | Khởi tạo cấu trúc Node.js, cấu hình npm & `GET /api/health` | Chạy `npm test` và thử gọi `GET /api/health` | Đạt | Không có |
 | Task 2 | Logic nghiệp vụ & In-memory Store (`bookingService`) | Chạy `npm test` kiểm tra validation, trùng lịch, liền kề, hủy lịch, múi giờ UTC+7 | Đạt | Không có |
+| Task 3 | Tích hợp API Endpoints vào Express (`src/app.js`) | Chạy `npm test` (integration test API) và thử gọi `/api/rooms`, `/api/bookings` | Đạt | Không có |
 
 ## Tiêu chí nghiệm thu của spec
 
