@@ -9,6 +9,7 @@ Commit gắn tag v0.1: (chưa gắn)
 | Task | Lời giao (tóm tắt) | Bạn kiểm bằng cách | Kết quả | Chỗ agent làm lệch |
 |---|---|---|---|---|
 | Task 1 | Khởi tạo cấu trúc Node.js, cấu hình npm & `GET /api/health` | Chạy `npm test` và thử gọi `GET /api/health` | Đạt | Không có |
+| Task 2 | Logic nghiệp vụ & In-memory Store (`bookingService`) | Chạy `npm test` kiểm tra validation, trùng lịch, liền kề, hủy lịch, múi giờ UTC+7 | Đạt | Không có |
 
 ## Tiêu chí nghiệm thu của spec
 
