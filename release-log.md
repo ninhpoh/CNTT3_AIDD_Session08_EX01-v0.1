@@ -12,6 +12,7 @@ Commit gắn tag v0.1: (chưa gắn)
 | Task 2 | Logic nghiệp vụ & In-memory Store (`bookingService`) | Chạy `npm test` kiểm tra validation, trùng lịch, liền kề, hủy lịch, múi giờ UTC+7 | Đạt | Không có |
 | Task 3 | Tích hợp API Endpoints vào Express (`src/app.js`) | Chạy `npm test` (integration test API) và thử gọi `/api/rooms`, `/api/bookings` | Đạt | Không có |
 | Task 4 | Giao diện tiếng Việt Responsive (`public/`) | Chạy `npm test`, mở `http://localhost:3000` trên desktop & mobile (~375px), thử đặt & hủy lịch | Đạt | Không có |
+| Task 5 | Chuẩn bị Production, Render Free, `docs/deploy.md`, `README.md` | Chạy `npm run build` và `PORT=4567 npm start`, kiểm tra `/` và `/api/health`, đọc `docs/deploy.md` | Đạt | Không có |
 
 ## Tiêu chí nghiệm thu của spec
 
@@ -29,7 +30,8 @@ Commit gắn tag v0.1: (chưa gắn)
 
 ## Cách quay lại bản trước
 
-(Sẽ cập nhật sau khi hoàn tất docs/deploy.md và phát hành v0.1)
+1. **Trên Render Dashboard:** Mở Web Service -> tab **Events** / **Deploys** -> chọn bản deploy ổn định trước đó -> bấm **Rollback to this deploy** (hoặc **Redeploy**).
+2. **Qua Git:** Chạy `git revert <commit_hash_bi_loi>` rồi `git push` để tạo commit đảo ngược an toàn và kích hoạt Render deploy lại bản ổn định (chi tiết trong `docs/deploy.md`).
 
 ## Giới hạn người dùng thử cần biết
 
