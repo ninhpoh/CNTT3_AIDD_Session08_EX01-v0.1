@@ -1,0 +1,35 @@
+# Nhật ký bản 0.1
+
+Link chạy: (chưa deploy)
+Dịch vụ dùng: Render Free
+Commit gắn tag v0.1: (chưa gắn)
+
+## Từng task trong plan
+
+| Task | Lời giao (tóm tắt) | Bạn kiểm bằng cách | Kết quả | Chỗ agent làm lệch |
+|---|---|---|---|---|
+| Task 1 | Khởi tạo cấu trúc Node.js, cấu hình npm & `GET /api/health` | Chạy `npm test` và thử gọi `GET /api/health` | Đạt | Không có |
+
+## Tiêu chí nghiệm thu của spec
+
+| Tiêu chí | Ở máy | Trên mạng |
+|---|---|---|
+| AC-01: Hiển thị 3 phòng họp mẫu (A: 4, B: 8, C: 12) | | |
+| AC-02: Có sẵn dữ liệu mẫu ban đầu khi khởi động | | |
+| AC-03: Đặt phòng thành công và hiện trong danh sách | | |
+| AC-04: Xem danh sách đặt phòng đầy đủ thông tin | | |
+| AC-05: Hủy lịch chuyển sang "Đã hủy", không xóa bản ghi | | |
+| AC-06: Không cho hủy lại lịch đã hủy | | |
+| EC-01..05: Kiểm tra rỗng, khoảng trắng, ngày quá khứ, giờ bắt đầu < kết thúc | | |
+| EC-06..09: Chặn trùng lịch, cho phép liền kề, đặt đè lịch đã hủy, khác phòng | | |
+| UI-01..02: Giao diện tiếng Việt, responsive desktop & mobile | | |
+
+## Cách quay lại bản trước
+
+(Sẽ cập nhật sau khi hoàn tất docs/deploy.md và phát hành v0.1)
+
+## Giới hạn người dùng thử cần biết
+
+- Dữ liệu đặt phòng được lưu trực tiếp trong bộ nhớ RAM của server (không dùng cơ sở dữ liệu).
+- Trên gói miễn phí của Render (Render Free), dịch vụ sẽ tự ngủ sau khoảng 15 phút không có truy cập; lần mở lại đầu tiên có thể mất khoảng 1 phút.
+- Khi server ngủ, khởi động lại hoặc deploy lại, toàn bộ lịch đặt phòng mới tạo sẽ mất và dữ liệu quay về dữ liệu mẫu ban đầu.
