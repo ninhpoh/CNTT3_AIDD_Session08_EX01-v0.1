@@ -1,8 +1,8 @@
 # Nhật ký bản 0.1
 
-Link chạy: (chưa deploy)
+Link chạy: [https://cntt3-aidd-session08-ex01-v0-1.onrender.com/](https://cntt3-aidd-session08-ex01-v0-1.onrender.com/)
 Dịch vụ dùng: Render Free
-Commit gắn tag v0.1: (chưa gắn)
+Commit gắn tag v0.1: 
 
 ## Từng task trong plan
 
